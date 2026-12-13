@@ -1,16 +1,103 @@
-# React + Vite
+# Product Explorer App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A mini e-commerce Product Explorer application developed using React and JavaScript as part of Web Development Assignment 2.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fetch products from DummyJSON API.
+- Display products in responsive product cards.
+- Loading and error handling.
+- Search products with 500ms debounce.
+- Filter products by category.
+- View individual product details.
+- Dynamic routing using React Router DOM.
+- Shopping cart using Context API and useReducer.
+- Add and remove products from cart.
+- Increase and decrease product quantities.
+- Display total cart item count.
+- Calculate total cart price.
+- Save cart data using LocalStorage.
+- Responsive user interface.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- Context API
+- useState and useEffect
+- useReducer
+- LocalStorage
+- Vite
+- DummyJSON API
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+product-explorer/
+├── public/
+├── screenshots/
+├── src/
+│   ├── components/
+│   ├── context/
+│   ├── hooks/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── README.md
+├── package.json
+└── vite.config.js
+```
+
+## Screenshots
+
+### 1. Home Page
+![Home Page](screenshots/home.png)
+
+### 2. Search and Category Filter
+![Search and Filter](screenshots/search.png)
+
+### 3. Product Details
+![Product Details](screenshots/details.png)
+
+### 4. Shopping Cart
+![Shopping Cart](screenshots/cart.png)
+
+### 5. LocalStorage Persistence
+![LocalStorage Persistence](screenshots/persistence.png)
+
+## API Used
+
+DummyJSON Products API:
+
+https://dummyjson.com/products
+
+## How to Run the Project
+
+1. Clone this repository:
+
+   `git clone https://github.com/Abdulrehman013/product-explorer.git`
+
+2. Open the project folder:
+
+   `cd product-explorer`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL provided by Vite.
+
+## Developer
+
+Web Development – Assignment 2
+Abdulrehman Butt..
+24010101-006
